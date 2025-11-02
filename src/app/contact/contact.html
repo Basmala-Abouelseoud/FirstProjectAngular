@@ -1,0 +1,68 @@
+<div class="container py-5">
+         <h2 class="text-uppercase mb-3 fs-1 fw-bolder text-center">contact section</h2>
+         <div class="divider">
+      <span class="line"></span>
+      <i class="fa-solid fa-star"></i>
+      <span class="line"></span>
+    </div>
+
+
+
+  <!-- userName -->
+  <div class="mb-3 position-relative mt-5">
+    @if (userName) {
+      <label class="floating-label text-success">userName :</label>
+    }
+    <input
+      type="text"
+      [value]="userName"
+      (input)="userName = $any($event.target).value"
+      placeholder="userName"
+      class="form-control"
+    />
+  </div>
+
+  <!-- userAge -->
+  <div class="mb-3 position-relative">
+    @if (userAge) {
+      <label class="floating-label text-success">userAge :</label>
+    }
+    <input
+      type="text"
+      [value]="userAge"
+      (input)="userAge = $any($event.target).value"
+      placeholder="userAge"
+      class="form-control"
+    />
+  </div>
+
+  <!-- userEmail -->
+  <div class="mb-3 position-relative">
+    @if (userEmail) {
+      <label class="floating-label text-success">userEmail :</label>
+    }
+    <input
+      type="text"
+      [value]="userEmail"
+      (input)="userEmail = $any($event.target).value"
+      placeholder="userEmail"
+      class="form-control"
+    />
+  </div>
+
+  <!-- userPassword -->
+  <div class="mb-3 position-relative">
+    @if (userPassword) {
+      <label class="floating-label text-success">userPassword :</label>
+    }
+    <input
+      type="password"
+      [value]="userPassword"
+      (input)="userPassword = $any($event.target).value"
+      placeholder="userPassword"
+      class="form-control"
+    />
+  </div>
+
+  <button class="btn">send Message</button>
+</div>

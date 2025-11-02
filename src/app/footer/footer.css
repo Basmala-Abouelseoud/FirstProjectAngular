@@ -1,0 +1,46 @@
+.footer{
+    background-color: #2c3e50;
+    color: #fff;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+}
+.card{
+     background-color: #2c3e50;
+border: none;
+       color: #fff;
+
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 18px;
+  transition:  0.3s ease;
+}
+
+
+.icon:hover {
+  background-color: white;
+  color: #1a1a1a;
+}
+
+
+@media (max-width: 576px) {
+  .icon {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+}
+
+.p{
+    background-color: #1A252F;
+}
+

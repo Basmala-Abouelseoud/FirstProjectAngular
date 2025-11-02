@@ -1,0 +1,34 @@
+.floating-label {
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  font-size: 14px;
+  background: white;
+  padding: 0 4px;
+  transition: all 1s ease;
+}
+
+
+h2{
+  color: #2C3E50;
+
+}
+.divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  background-color: #2C3E50;
+  margin: 0 10px;
+  border-radius: 2px;
+}
+
+.btn{
+  background-color: #1ABC9C;
+  color: white;
+}

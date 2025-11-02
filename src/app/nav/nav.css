@@ -1,0 +1,28 @@
+ nav{
+    background-color: #2C3E50 ;
+}
+
+nav a{
+    color: #fff;
+    font-weight: 700;
+}
+a.bg-teal {
+  background-color: #1ABC9C ;
+}
+
+.navbar {
+  transition: padding 350ms ease-in-out;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+ 

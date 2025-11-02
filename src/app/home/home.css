@@ -1,0 +1,39 @@
+.home-section {
+  background-color: #1abc9c; 
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  background-color: white;
+  margin: 0 10px;
+  border-radius: 2px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+}
